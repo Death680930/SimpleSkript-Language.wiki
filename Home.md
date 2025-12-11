@@ -373,3 +373,5 @@ You can now:
 * Run loops
 * Use conditions
 * Make everything interactive
+
+<sub>- Guide by A.I. If you need help please let me know!</sub>
